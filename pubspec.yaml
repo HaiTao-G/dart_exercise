@@ -1,0 +1,11 @@
+name: dart_exercise
+description: 面向 Java 开发者的 Dart 基础与进阶学习项目（衔接 Flutter 开发）。
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.13.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.32.0
